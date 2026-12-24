@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ec">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Photonics">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<title>Semiconductor Photonics · Exam Trainer</title>
+<link rel="stylesheet" href="katex/katex.min.css">
+<script defer src="katex/katex.min.js"></script>
+<script defer src="katex/auto-render.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><span class="brand-mark">λ</span><span>Photonics <em>Trainer</em></span></a>
+  <nav id="nav">
+    <a href="#home" data-v="home"><i>⌂</i><span>Home</span></a>
+    <a href="#exer" data-v="exer"><i>✐</i><span>Exercises</span></a>
+    <a href="#drill" data-v="drill"><i>✦</i><span>Drill</span><b id="duecount" class="pill due"></b></a>
+    <a href="#build" data-v="build"><i>⇅</i><span>Build</span></a>
+    <a href="#book" data-v="book"><i>❧</i><span>Book</span></a>
+    <a href="#lab" data-v="lab"><i>∿</i><span>Lab</span></a>
+    <a href="#quiz" data-v="quiz"><i>◉</i><span>Quiz</span></a>
+    <a href="#flash" data-v="flash"><i>▢</i><span>Cards</span></a>
+    <a href="#lightning" data-v="lightning"><i>ϟ</i><span>Lightning</span></a>
+    <a href="#exam" data-v="exam"><i>✎</i><span>Exam</span></a>
+    <a href="#bank" data-v="bank"><i>≣</i><span>Bank</span></a>
+    <a href="#review" data-v="review"><i>↺</i><span>Review</span><b id="revcount" class="pill"></b></a>
+    <a href="#formulas" data-v="formulas"><i>∑</i><span>Formulas</span></a>
+  </nav>
+</header>
+<main id="app"></main>
+<footer class="foot">Built on your study book v2 and on the exercise book (lectures of Prof. Nisoli, exercise classes, official problems 2021–2026). Progress is saved in this browser. <a href="#sync" id="synclink">Sync: <span id="syncst">off</span></a> · <button id="reset" class="link">Reset progress</button></footer>
+<script src="data.js"></script>
+<script src="drill.js"></script>
+<script src="exer.js"></script>
+<script src="lab.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
